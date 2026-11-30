@@ -164,6 +164,7 @@ trims `MotionControl.cpp`.
 ## Build resources
 
 - [Bill of Material](https://toolknox.github.io/Titan/bill-of-material.html)
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=titan)
 
 ## Bill of Material
 
